@@ -28,11 +28,13 @@ public class Main {
         //Задача 3
         int year = 2021;
         if (year >= 1584) {
-            if ((year % 400) == 0 && (year % 4) == 0 && (year % 100) != 0) {
+            if ((year % 400 == 0) || ((year % 4 == 0) && (year % 100 != 0))) {
                 System.out.println(year + " год является високосным");
             } else {
                 System.out.println(year + " год не является високосным");
             }
+        } else {
+            System.out.println(year + " год не является високосным");
         }
 
         //Задача 4
@@ -49,7 +51,7 @@ public class Main {
 
         //Задача 5
         short monthNumber = 12;
-        if (monthNumber < 0 && monthNumber > 12) {
+        if (monthNumber <= 0 && monthNumber > 12) {
             System.out.println("Введен не корректный номер месяца");
         } else {
             switch (monthNumber) {
